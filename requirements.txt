@@ -1,0 +1,6 @@
+ultralytics>=8.3.0
+opencv-python>=4.8.0
+matplotlib>=3.7.0
+tqdm>=4.65.0
+kagglehub>=0.3.0
+certifi>=2024.0.0
